@@ -10,6 +10,7 @@ We do not require you to create an account or provide your real name, home addre
 • Leaderboard & Platform Identifiers: If you sign in to platform gaming services (Google Play Games or Apple Game Center), your public gamer tag/alias and high-score floor progress may be displayed on global or event leaderboards.
 • Device & Diagnostic Information: Device model, operating system version, language settings, IP address (used for approximate region/country detection), crash logs, and performance metrics to help us fix bugs and optimize battery and frame-rate performance.
 • Advertising & Purchase Identifiers: Advertising IDs (such as Google Advertising ID or Apple IDFA, subject to your device permissions) and transaction receipts/purchase tokens when you watch optional rewarded advertisements or buy In-App Purchases (IAPs). Payment card details are processed strictly by Google Play or the Apple App Store and are never seen or stored by us.
+• Support Messages: If you contact us through the Game's Contact Us form, we receive the issue type and comment you submit, your email address if you choose to provide one, a randomly generated player ID, and your game version, device model, operating system version, and current floor/level. We use this information only to respond to you and to investigate and fix the issue you report.
 
 2. How We Use Information
 
@@ -25,6 +26,7 @@ The Game uses trusted third-party SDKs that may collect data in accordance with 
 • Game Engine & Analytics: Unity Technologies (https://unity.com/legal/privacy-policy)
 • Platform Services & Billing: Google Play Services / Google Play Billing (https://policies.google.com/privacy) and Apple App Store / Game Center (https://www.apple.com/legal/privacy/)
 • Advertising Partners: [Insert Your Ad Network(s), e.g., Google AdMob / Unity Ads / AppLovin] — used only when you choose to watch rewarded ads or view in-game ad placements.
+• Support Messaging: Google (https://policies.google.com/privacy) and Zoho (https://www.zoho.com/privacy.html) — used to deliver and store messages you send through the Contact Us form.
 
 4. Advertising Choices & Opt-Out
 
